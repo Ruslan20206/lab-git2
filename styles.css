@@ -2,8 +2,8 @@ body {
     margin: 0;
     padding: 20px;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background-color: #f0f0f0;
-    color: #333;
+    background-color: #eaeded;
+    color: #111;
     line-height: 1.6;
 }
 
@@ -11,14 +11,15 @@ body {
     max-width: 1200px;
     margin: 0 auto;
     background-color: #fff;
-    border: 3px solid #333;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
 }
 
 header {
-    background-color: #2c3e50;
+    background-color: #131921;
     color: white;
     padding: 20px 30px;
-    border: 2px solid #1a252f;
     display: flex;
     align-items: center;
     gap: 20px;
@@ -27,31 +28,36 @@ header {
 header .logo {
     width: 60px;
     height: 60px;
-    background-color: #3498db;
+    background-color: #fff;
     border-radius: 50%;
     padding: 5px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    object-fit: contain;
 }
 
 header h1 {
     margin: 0;
     font-size: 2em;
+    font-weight: 600;
 }
 
 .content-wrapper {
     display: flex;
-    border: 2px solid #bdc3c7;
 }
 
 main {
     flex: 2;
-    background-color: #ecf0f1;
+    background-color: #fff;
     padding: 30px;
-    border: 2px solid #95a5a6;
+    border-right: 1px solid #eaeded;
 }
 
 main h2 {
-    color: #2c3e50;
+    color: #232f3e;
     margin-top: 0;
+    border-bottom: 2px solid #febd69;
+    padding-bottom: 8px;
+    display: inline-block;
 }
 
 main p {
@@ -62,9 +68,11 @@ main p {
 main img {
     width: 250px;
     height: 180px;
-    background-color: #95a5a6;
-    border: 2px solid #7f8c8d;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 1px solid #ddd;
     margin: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
 }
 
 .float-left {
@@ -79,15 +87,16 @@ main img {
 
 .sidebar {
     flex: 1;
-    background-color: #d5dbdb;
+    background-color: #f7f9fa;
     padding: 30px 20px;
-    border: 2px solid #95a5a6;
 }
 
 .sidebar h3 {
-    color: #2c3e50;
+    color: #232f3e;
     margin-top: 0;
     margin-bottom: 20px;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 8px;
 }
 
 .sidebar nav {
@@ -99,26 +108,36 @@ main img {
 .sidebar a {
     display: block;
     padding: 12px 15px;
-    background-color: #3498db;
-    color: white;
+    background: linear-gradient(to bottom, #f7dfa5, #f0c14b);
+    border: 1px solid #a88734;
+    color: #111;
     text-decoration: none;
     border-radius: 5px;
     text-align: center;
-    transition: background-color 0.3s ease;
+    font-weight: 500;
+    box-shadow: 0 1px 0 rgba(255,255,255,0.4) inset;
+    transition: background 0.2s ease, border-color 0.2s ease, transform 0.1s ease;
 }
 
 .sidebar a:hover {
-    background-color: #e74c3c;
+    background: linear-gradient(to bottom, #f5d078, #eeb933);
+    border-color: #846a29;
+}
+
+.sidebar a:active {
+    transform: translateY(1px);
 }
 
 footer {
-    background-color: #34495e;
+    background-color: #232f3e;
     color: white;
     padding: 20px 30px;
     text-align: center;
-    border: 2px solid #2c3e50;
+    border-top: 4px solid #37475a;
 }
 
 footer p {
     margin: 0;
+    color: #ccc;
+    font-size: 0.9em;
 }
